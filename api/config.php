@@ -1,0 +1,3 @@
+<?php
+define('SUPABASE_URL', 'https://ghvcehbgivupekdxmjet.supabase.co');
+define('SUPABASE_SERVICE_KEY', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdodmNlaGJnaXZ1cGVrZHhtamV0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY2MjQxODQsImV4cCI6MjA3MjIwMDE4NH0.HrAzGGwGrlU3y7_2TnyxbN8NcqqwEe8DlY1MEtxWdjI');
